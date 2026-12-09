@@ -2,26 +2,8 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 💡 **Full Stack Developer** proficient in the **MERN** and **PERN** stacks with a strong interest in **Data Science**, focused on building scalable web applications and data-driven solutions.
-- 🎓 Pursuing **M.Sc. in Data Science** (CGPA: 9.4) at *KPR College of Arts Science and Research, Coimbatore* (Proficiency Award 2025–2026) | B.C.A. (CGPA: 8.8) from *RVS College of Arts and Science*.
-- 💼 **Software Engineer Intern** @ *SHNOOR International LLC* (MERN, HRMS/SaaS, RESTful APIs, Docker & CI/CD) & **AI & ML Intern** @ *IICT* (Python, Data Science, Machine Learning & Neural Networks).
-- 🚀 Key Projects: **Orvexa Workspace** (*Enterprise Collaboration Suite* — PERN, TypeScript monorepo, React 19, Express 5, Socket.io, LiveKit SFU, TanStack Virtual/Query, Docker) & **IronParadise** (*Gym Management ERP* — MERN, TypeScript, local Ollama AI recommendations, atomic MongoDB transactions, Docker).
-- 🧠 Core Focus: **Machine Learning**, **REST APIs**, and **System Design**.
-- 📫 Reach me at **[iamvishnuthangaraj@gmail.com](mailto:iamvishnuthangaraj@gmail.com)**
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=vishnuthangaraj&theme=github-dark&mode=dark" alt="vishnuthangaraj's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=vishnuthangaraj&theme=nightowl&hide_border=true&cache_seconds=86400" alt="vishnuthangaraj's GitHub Streak" width="49%" />
-</p>
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=vishnuthangaraj&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=vishnuthangaraj&theme=github-dark&mode=dark" alt="vishnuthangaraj's Activity Graph" />
 </p>
 
 ##
